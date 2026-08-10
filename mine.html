@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content=" nangoh jordan a local bussines owner and student in douala cameroun">
+    <title>nangoh jordan</title>
+    <meta name="google-site-verification" content="nWb_EKM_sGlMuRdwMnbN5Ii_ycbyq6R4J2d4ns14Xpw" />
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #121212;
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* Container for the text phrase */
+        .text-container {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        /* Individual word styling and animation */
+        .word {
+            opacity: 0;
+            display: inline-block;
+            margin-right: 8px;
+            animation: fadeIn 0.8s forwards;
+        }
+
+        /* Staggered animation delays for each word */
+        .word:nth-child(1) { animation-delay: 0.5s; }
+        .word:nth-child(2) { animation-delay: 1.0s; }
+        .word:nth-child(3) { animation-delay: 1.5s; }
+        .word:nth-child(4) { animation-delay: 2.0s; }
+
+        /* Links container styling */
+        .links-container {
+            opacity: 0;
+            display: flex;
+            gap: 20px;
+            animation: fadeIn 1s forwards;
+            animation-delay: 2.8s; /* Appears after all words finish */
+        }
+
+        .links-container a {
+            color: #00adb5;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        .links-container a:hover {
+            color: #eee;
+        }
+
+        /* Keyframe animation for gradual appearance */
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+            }
+        }
+        /* Base setup for alignment (Optional, just to show off the glow against a dark background) */
+body {
+  background-color: #0d0f12;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* The core button styling */
+.multicolor-glow-btn {
+  position: relative;
+  padding: 16px 40px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+  background: #161920;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  outline: none;
+  z-index: 1; /* Ensures text stays above the glow */
+}
+
+/* Text wrapper to ensure crisp rendering over the glow */
+.multicolor-glow-btn span {
+  position: relative;
+  z-index: 2;
+}
+
+/* The multicolor glowing shadow layer */
+.multicolor-glow-btn::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(45deg, #ff007f, #7f00ff, #00f0ff, #ff007f);
+  background-size: 400%;
+  border-radius: 14px; /* Slightly larger than button radius to match outline */
+  z-index: -1;
+  filter: blur(12px);
+  opacity: 0.6;
+  transition: opacity 0.3s ease-in-out, filter 0.3s ease-in-out;
+}
+
+/* Hover effects to amplify the multicolor glow */
+.multicolor-glow-btn:hover::before {
+  opacity: 1;
+  filter: blur(20px);
+  animation: shift-gradient 6s linear infinite;
+}
+
+/* Optional: Smoothly pulse the color when hovering */
+@keyframes shift-gradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Base setup for alignment (Optional dark theme context) */
+body {
+  background-color: #0b0c10;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  color: #ffffff;
+}
+
+/* The primary box styling */
+.glow-box {
+  position: relative;
+  width: 700pxpx;
+  padding: 30px;
+  background: #12141c; /* Matches inner box color to hide the center gradient */
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  height: 400px;
+  border: solid;border-width: 16px;border-color: purple;
+}
+
+/* Base style for both border and glow layers */
+.glow-box::before,
+.glow-box::after {
+  content: '';
+  position: absolute;
+  top: -2px; /* Pulls edge out to create a 2px crisp border thickness */
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(45deg, #ff0055, #00ff66, #00ffff, #ff0055);
+  background-size: 400%;
+  border-radius: 18px; /* Slightly larger to align perfectly with inner radius */
+  animation: move-gradient 8s linear infinite;
+}
+
+/* The Border Layer */
+.glow-box::before {
+  z-index: -1;
+}
+
+/* The Glow Layer (Uses blur to project light outward) */
+.glow-box::after {
+  z-index: -2;
+  filter: blur(25px);
+  opacity: 0.75;
+}
+
+/* Infinite color shifting animation */
+@keyframes move-gradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.in{
+  border-radius: 5px;
+        height: 50px;
+        border: solid;border-width: 5px;border-color: purple;
+        width: 350px;
+        background-color: #121212;
+}
+
+ 
+    .but{
+    border: solid;border-width: 5px;border-color: white;background-color: purple;border-radius: 10px;
+    height: 38px;
+    width: 100px;
+
+}
+    </style>
+</head>
+<body>
+
+    <!-- 1. Text Section: Words appear one by one -->
+    <div class="text-container">
+        <span class="word">Welcome to </span>
+        <span class="word">nangoh jordans</span>
+        <span class="word">oficial </span>
+        <span class="word">page.</span>
+    </div>
+
+    <!-- 2. Navigation Section: Social Media Links -->
+    <div class="links-container">
+        <a href="https://wa.me/" +237698509192="target="_blank">WhatsApp</a>
+        <a href="https://tiktok.com" target="_blank">TikTok</a>
+        <a href="https://www.instagram.com/young2372026?igsh=bzdqdXFicGN4OTVi&amp;utm_source=qr" target="_blank">Instagram</a>
+        <a href="mailto:nangohjordy@gmail.com">Contact</a>
+    </div> <br><br>
+ <button class="multicolor-glow-btn" popovertarget="h1">
+  <span> i have a problem with jordan</span>
+</button>
+ <section id="h1" popover  class="glow-box" > <div>
+    <span class="word">please whrite </span>
+    <span class="word"> what jodan </span>
+    <span class="word">did</span>
+    <span class="word">to you</span>
+     <span class="word">or the </span>
+      <span class="word">problem you have </span>
+       <span class="word">with him</span> </div>
+    <form action="https://formspree.io/f/xwlevyyz" method="POST">
+  
+  <label for="message"> <h2>know that this messege will go straight to jordan</h2></label><br>
+  <textarea id="message" name="message" rows="5" cols="30"  required placeholder="feedback" class="in"></textarea><br><br>
+<label for="email">Your Email Address:</label><br>
+   <input type="email" id="email" name="_replyto" placeholder="name@example.com" required class="email"><br><br>
+<button type="submit" class="but">send</button>
+
+    </secttion>
+</body>
+</html>
